@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "AI CyberShield",
+    "slug": "cybershield-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "cybershield",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#050816",
+    "splash": {
+      "backgroundColor": "#050816"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.cybershield.enterprise"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#050816"
+      },
+      "package": "com.cybershield.enterprise"
+    },
+    "plugins": ["expo-router"]
+  }
+}
